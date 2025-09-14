@@ -1,0 +1,90 @@
+[
+  {
+    "id": "jackery-1000-v2",
+    "name": "Jackery Explorer 1000 v2",
+    "brand": "Jackery",
+    "capacityWh": 1070,
+    "efficiency": 0.9,
+    "amazonLink": "https://www.amazon.com/dp/B0D7PPG25F",
+    "price": 799,
+    "weight": 23.8,
+    "dimensions": "12.6 x 8.9 x 10.3 inches"
+  },
+  {
+    "id": "ecoflow-delta-2",
+    "name": "EcoFlow Delta 2",
+    "brand": "EcoFlow",
+    "capacityWh": 1024,
+    "efficiency": 0.85,
+    "amazonLink": "https://www.amazon.com/dp/B0B9XB57XM",
+    "price": 699,
+    "weight": 27,
+    "dimensions": "15.7 x 8.3 x 11 inches"
+  },
+  {
+    "id": "goal-zero-yeti-500x",
+    "name": "Goal Zero Yeti 500X",
+    "brand": "Goal Zero",
+    "capacityWh": 505,
+    "efficiency": 0.88,
+    "amazonLink": "https://www.amazon.com/dp/B0CRDBGN2N",
+    "price": 499,
+    "weight": 12.9,
+    "dimensions": "11.7 x 8.1 x 7.9 inches"
+  },
+  {
+    "id": "bluetti-ac200l",
+    "name": "Bluetti AC200L",
+    "brand": "Bluetti",
+    "capacityWh": 2048,
+    "efficiency": 0.9,
+    "amazonLink": "https://www.amazon.com/dp/B0CLGZB3L6",
+    "price": 1599,
+    "weight": 62,
+    "dimensions": "16.5 x 11 x 13.6 inches"
+  },
+  {
+    "id": "anker-solix-c800",
+    "name": "Anker SOLIX C800",
+    "brand": "Anker",
+    "capacityWh": 768,
+    "efficiency": 0.87,
+    "amazonLink": "https://www.amazon.com/dp/B0C6MC2CTN",
+    "price": 599,
+    "weight": 23.8,
+    "dimensions": "12.8 x 8.9 x 9.6 inches"
+  },
+  {
+    "id": "jackery-500",
+    "name": "Jackery Explorer 500",
+    "brand": "Jackery",
+    "capacityWh": 518,
+    "efficiency": 0.9,
+    "amazonLink": "https://www.amazon.com/dp/B07SM5HBK1",
+    "price": 499,
+    "weight": 13.32,
+    "dimensions": "11.8 x 7.6 x 9.2 inches"
+  },
+  {
+    "id": "ecoflow-river-2",
+    "name": "EcoFlow River 2",
+    "brand": "EcoFlow",
+    "capacityWh": 256,
+    "efficiency": 0.85,
+    "amazonLink": "https://www.amazon.com/dp/B0B8MXPRDB",
+    "price": 249,
+    "weight": 7.7,
+    "dimensions": "9.6 x 8.5 x 5.7 inches"
+  },
+  {
+    "id": "anker-521",
+    "name": "Anker PowerHouse 521",
+    "brand": "Anker",
+    "capacityWh": 256,
+    "efficiency": 0.87,
+    "amazonLink": "https://www.amazon.com/dp/B09FF46FQ9",
+    "price": 199,
+    "weight": 8.4,
+    "dimensions": "8.5 x 5.7 x 6.5 inches"
+  }
+]

@@ -1,0 +1,66 @@
+[
+  {
+    "id": "resmed-airsense-10",
+    "name": "AirSense 10 AutoSet",
+    "brand": "ResMed",
+    "powerNoHumidifier": 35,
+    "powerWithHumidifier": 65,
+    "notes": "Most popular model, very efficient"
+  },
+  {
+    "id": "resmed-airsense-11",
+    "name": "AirSense 11 AutoSet",
+    "brand": "ResMed",
+    "powerNoHumidifier": 40,
+    "powerWithHumidifier": 70,
+    "notes": "Latest model with Bluetooth connectivity"
+  },
+  {
+    "id": "philips-dreamstation-2",
+    "name": "DreamStation 2 Auto",
+    "brand": "Philips",
+    "powerNoHumidifier": 45,
+    "powerWithHumidifier": 75,
+    "notes": "Replacement for recalled DreamStation"
+  },
+  {
+    "id": "resmed-aircurve-10",
+    "name": "AirCurve 10 VAuto",
+    "brand": "ResMed",
+    "powerNoHumidifier": 50,
+    "powerWithHumidifier": 80,
+    "notes": "BiPAP machine for complex sleep apnea"
+  },
+  {
+    "id": "fisher-paykel-sleepstyle",
+    "name": "SleepStyle Auto",
+    "brand": "Fisher & Paykel",
+    "powerNoHumidifier": 42,
+    "powerWithHumidifier": 73,
+    "notes": "Good for sensitive users"
+  },
+  {
+    "id": "resmed-airmini",
+    "name": "AirMini AutoSet",
+    "brand": "ResMed",
+    "powerNoHumidifier": 20,
+    "powerWithHumidifier": 32,
+    "notes": "Ultra-portable travel CPAP"
+  },
+  {
+    "id": "transcend-micro",
+    "name": "Transcend Micro",
+    "brand": "Somnetics",
+    "powerNoHumidifier": 18,
+    "powerWithHumidifier": 28,
+    "notes": "Compact travel CPAP"
+  },
+  {
+    "id": "hdm-z2",
+    "name": "Z2 Auto Travel CPAP",
+    "brand": "HDM",
+    "powerNoHumidifier": 24,
+    "powerWithHumidifier": 38,
+    "notes": "Lightweight travel option"
+  }
+]
