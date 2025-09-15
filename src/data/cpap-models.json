@@ -27,6 +27,14 @@
     "id": "resmed-aircurve-10",
     "name": "AirCurve 10 VAuto",
     "brand": "ResMed",
+    "powerNoHumidifier": 56,
+    "powerWithHumidifier": 73,
+    "notes": "Newer BiPAP machine for complex sleep apnea"
+  },
+  {
+    "id": "resmed-aircurve-11",
+    "name": "AirCurve 11 VAuto",
+    "brand": "ResMed",
     "powerNoHumidifier": 50,
     "powerWithHumidifier": 80,
     "notes": "BiPAP machine for complex sleep apnea"

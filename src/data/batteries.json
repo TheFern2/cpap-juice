@@ -87,4 +87,16 @@
     "weight": 8.4,
     "dimensions": "8.5 x 5.7 x 6.5 inches"
   }
+  ,
+  {
+    "id": "inui-27000",
+    "name": "Inui Power Bank 140 - BI-B64",
+    "brand": "Inui",
+    "capacityWh": 324,
+    "efficiency": 0.87,
+    "amazonLink": "https://www.amazon.com/INIU-27000mAh-Capacity-Powerbank-Compatible/",
+    "price": 73,
+    "weight": 1.4,
+    "dimensions": "7.2 x 3.5 x 1.0 inches"
+  }
 ]
